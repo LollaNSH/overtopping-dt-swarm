@@ -2,12 +2,12 @@ cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 title: "overtopping-dt-swarm: a physics-informed digital twin with UAV-swarm active sensing for wave-overtopping early warning"
 authors:
-  - family-names: N. El-Shenhabi
-    given-names: Alaa
-    affiliation: "Electronics and Communications Engineering Department, Faculty of Engineering, Mansoura University, Egypt"
-    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+  - family-names: El-Shenhabi
+    given-names: Alaa N.
+    email: alaa_nabil@mans.edu.eg
+    affiliation: "Department of Electronics and Communication Engineering, Faculty of Engineering, Mansoura University, Mansoura 35516, Egypt"
 version: 1.0.0
 date-released: 2026-12-13
 license: MIT
-repository-code: "https://github.com/<LollaNSH>/overtopping-dt-swarm"
+doi: 10.5281/zenodo.25161545
 keywords: [wave overtopping, digital twin, UAV swarm, active sensing, conformal prediction, multi-agent reinforcement learning]
